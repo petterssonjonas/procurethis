@@ -1,0 +1,23 @@
+{
+  "name": "procurethis",
+  "version": "0.1.0",
+  "description": "Terminal-based procurement dashboard for commodity and market pricing data",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "bun run src/index.tsx",
+    "start": "bun run src/index.tsx",
+    "build": "bun build src/index.tsx --compile --outfile procurethis",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.5.1",
+    "@opentui/react": "^0.5.1",
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "@types/react": "^19.0.0",
+    "typescript": "^7.0.2"
+  }
+}

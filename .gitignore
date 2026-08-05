@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+procurethis
+.DS_Store
+.claude/
+.procurethis-settings.json
+AGENTS.md
+CLAUDE.md
+.gitnexus/
